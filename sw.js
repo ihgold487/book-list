@@ -1,5 +1,5 @@
-const BUILD_ID="f19fd41d-abd3-4f78-a3b1-43f0f3b21185";
-const FILES=["favicon.svg","google-books-attribution.png","icon-192.png","icon-512.png","manifest.webmanifest","reading.webp","assets/dm-sans-latin-wght-normal-B-1ZcOuy.woff2","assets/esm-FZy9p2B3.js","assets/fraunces-latin-wght-normal-C5-ghFHp.woff2","assets/index-C4BVG-Ym.js","assets/index-DDCaviKD.css","covers/achilles.webp","covers/circe.webp","covers/creative.webp","covers/hail-mary.webp","covers/james.webp","covers/midnight.webp","covers/tomorrow.webp","covers/women.webp"];
+const BUILD_ID="076bea00-7671-4921-a2f4-de5072c8af14";
+const FILES=["favicon.svg","google-books-attribution.png","icon-192.png","icon-512.png","manifest.webmanifest","reading.webp","assets/dm-sans-latin-wght-normal-B-1ZcOuy.woff2","assets/esm-FZy9p2B3.js","assets/fraunces-latin-wght-normal-C5-ghFHp.woff2","assets/index-BGy7HQcz.css","assets/index-CZMq830I.js","covers/achilles.webp","covers/circe.webp","covers/creative.webp","covers/hail-mary.webp","covers/james.webp","covers/midnight.webp","covers/tomorrow.webp","covers/women.webp"];
 const shellPath = new URL(self.registration.scope).pathname;
 const cachePrefix = 'booklog:' + shellPath + ':';
 const cacheName = cachePrefix + BUILD_ID;
