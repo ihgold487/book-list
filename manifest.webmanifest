@@ -1,8 +1,28 @@
 {
- "id":"./", "name":"Booklog · Reading journal", "short_name":"Booklog",
- "start_url":"./", "scope":"./", "display":"standalone", "background_color":"#fffefa",
- "theme_color":"#19564c", "icons":[
- {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
- {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
- ]
+  "id": "./",
+  "name": "Booklog \u00b7 Reading journal",
+  "short_name": "Booklog",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffefa",
+  "theme_color": "#19564c",
+  "icons": [
+    {
+      "src": "momsam-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "momsam-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "momsam-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
 }
