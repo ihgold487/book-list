@@ -1,5 +1,5 @@
-const BUILD_ID="daef741a-e39d-4e9f-9053-c68fcbdb9efb";
-const FILES=["favicon.svg","icon-192.png","icon-512.png","manifest.webmanifest","reading.webp","assets/dm-sans-latin-wght-normal-B-1ZcOuy.woff2","assets/esm-FZy9p2B3.js","assets/fraunces-latin-wght-normal-C5-ghFHp.woff2","assets/index-C1lLphf8.css","assets/index-CBV5xdXV.js","covers/achilles.webp","covers/circe.webp","covers/creative.webp","covers/hail-mary.webp","covers/james.webp","covers/midnight.webp","covers/tomorrow.webp","covers/women.webp"];
+const BUILD_ID="48e1b96f-5b56-4251-95fa-5e5e47b4cb7f";
+const FILES=["favicon.svg","icon-192.png","icon-512.png","manifest.webmanifest","reading.webp","assets/dm-sans-latin-wght-normal-B-1ZcOuy.woff2","assets/esm-FZy9p2B3.js","assets/fraunces-latin-wght-normal-C5-ghFHp.woff2","assets/index-C0e9_c_q.css","assets/index-D0LNAwCx.js","covers/achilles.webp","covers/circe.webp","covers/creative.webp","covers/hail-mary.webp","covers/james.webp","covers/midnight.webp","covers/tomorrow.webp","covers/women.webp"];
 const shellPath = new URL(self.registration.scope).pathname;
 const cachePrefix = 'booklog:' + shellPath + ':';
 const cacheName = cachePrefix + BUILD_ID;
@@ -20,6 +20,7 @@ self.addEventListener('install', (event) => {
         throw Error('Unavailable app shell');
       await cache.put(shellPath, shell);
       await cache.addAll(assetPaths);
+      await self.skipWaiting();
     })(),
   );
 });
